@@ -5,14 +5,14 @@
 <p align="center">Copy it frame for frame, or make your own like it, delivered as a complete, layered, editable video project.</p>
 
 <p align="center">
-  <a href="CHANGELOG.md"><img alt="version: 1.0.0" src="https://img.shields.io/badge/version-1.0.0-00bec8"></a>
+  <a href="CHANGELOG.md"><img alt="version: 1.0.1" src="https://img.shields.io/badge/version-1.0.1-00bec8"></a>
   <a href="LICENSE"><img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-3f3f46"></a>
   <a href="#quick-start"><img alt="runs in: OpenFilm · any agent" src="https://img.shields.io/badge/runs%20in-OpenFilm%20%C2%B7%20any%20agent-18181b"></a>
 </p>
 
 <p align="center">English · <a href="README.zh-CN.md">简体中文</a></p>
 
-<p align="center"><img src="skills/video-remake/media/ad-compare.webp" alt="Left: the original, a creator straightening frizzy curls with a steam brush. Right: the remake, with a made-up creator and a made-up brush, shot for shot" width="548"></p>
+<p align="center"><img src="docs/media/ad-compare.webp" alt="Left: the original, a creator straightening frizzy curls with a steam brush. Right: the remake, with a made-up creator and a made-up brush, shot for shot" width="548"></p>
 <p align="center"><sub>Left: the original, <a href="https://www.youtube.com/watch?v=fiqE-ll7dUI">Luna Rey's steam brush ad</a> (YouTube, June 2026, 45.5M views).<br>Right: the remake, with a made-up person and product; its 25 shots keep the original's order, cuts and caption timing, every cut within a frame.</sub></p>
 
 An open-source skill for AI agents. Install it in [OpenFilm](https://openfilm.dev) with one click and watch it render live; it works the same in Claude Code, Codex and any other agent.

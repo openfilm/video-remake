@@ -5,14 +5,14 @@
 <p align="center">可逐帧复刻，也可同款创作，交付完整、分层、可编辑的视频工程。</p>
 
 <p align="center">
-  <a href="CHANGELOG.md"><img alt="version: 1.0.0" src="https://img.shields.io/badge/version-1.0.0-00bec8"></a>
+  <a href="CHANGELOG.md"><img alt="version: 1.0.1" src="https://img.shields.io/badge/version-1.0.1-00bec8"></a>
   <a href="LICENSE"><img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-3f3f46"></a>
   <a href="#快速开始"><img alt="runs in: OpenFilm · any agent" src="https://img.shields.io/badge/runs%20in-OpenFilm%20%C2%B7%20any%20agent-18181b"></a>
 </p>
 
 <p align="center"><a href="README.md">English</a> · 简体中文</p>
 
-<p align="center"><img src="skills/video-remake/media/ad-compare.webp" alt="左：原片，一位博主用蒸汽直发梳把一头炸毛卷发拉直。右：同款，换成虚构的博主和虚构的直发梳，镜头一一对应" width="548"></p>
+<p align="center"><img src="docs/media/ad-compare.webp" alt="左：原片，一位博主用蒸汽直发梳把一头炸毛卷发拉直。右：同款，换成虚构的博主和虚构的直发梳，镜头一一对应" width="548"></p>
 <p align="center"><sub>左：原片，<a href="https://www.youtube.com/watch?v=fiqE-ll7dUI">Luna Rey 的蒸汽直发梳带货</a>（YouTube，2026 年 6 月，4550 万播放）。<br>右：同款，人和产品都是虚构的；25 个镜头的顺序、切点和字幕时间都照原片，切点最多差 1 帧。</sub></p>
 
 给 AI 智能体用的开源技能。在 [OpenFilm](https://openfilm.dev) 里一键安装、实时渲染，在 Claude Code、Codex 等任何智能体里一样能用。

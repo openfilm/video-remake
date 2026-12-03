@@ -4,9 +4,7 @@
 
 Copy it frame for frame, or make your own like it, delivered as a complete, layered, editable video project.
 
-![Left: the original. Right: the remake, with a made-up person and product, shot for shot.](media/ad-compare.webp)
-
-The original is [Luna Rey's steam brush ad](https://www.youtube.com/watch?v=fiqE-ll7dUI) (YouTube, June 2026, 45.5M views). The remake's 25 shots keep its order, cuts and caption timing, every cut within a frame.
+The video above: on the left the original, [Luna Rey's steam brush ad](https://www.youtube.com/watch?v=fiqE-ll7dUI) (YouTube, June 2026, 45.5M views); on the right the remake, with a made-up person and product. Its 25 shots keep the original's order, cuts and caption timing, every cut within a frame.
 
 An open-source skill for AI agents. Install it in [OpenFilm](https://openfilm.dev) with one click and watch it render live; it works the same in Claude Code, Codex and any other agent.
 

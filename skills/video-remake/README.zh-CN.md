@@ -4,9 +4,7 @@
 
 可逐帧复刻，也可同款创作，交付完整、分层、可编辑的视频工程。
 
-![左：原片。右：同款，人和产品都是虚构的，镜头一一对应。](media/ad-compare.webp)
-
-原片是 [Luna Rey 的蒸汽直发梳带货](https://www.youtube.com/watch?v=fiqE-ll7dUI)（YouTube，2026 年 6 月，4550 万播放）。同款的 25 个镜头，顺序、切点和字幕时间都照原片，切点最多差 1 帧。
+上方的视频：左边是原片，[Luna Rey 的蒸汽直发梳带货](https://www.youtube.com/watch?v=fiqE-ll7dUI)（YouTube，2026 年 6 月，4550 万播放）；右边是同款，人和产品都是虚构的。25 个镜头的顺序、切点和字幕时间都照原片，切点最多差 1 帧。
 
 给 AI 智能体用的开源技能。在 [OpenFilm](https://openfilm.dev) 里一键安装、实时渲染，在 Claude Code、Codex 等任何智能体里一样能用。
 

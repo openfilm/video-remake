@@ -4,11 +4,9 @@ Remake any video with one sentence
 
 Copy it frame for frame, or make your own like it, delivered as a complete, layered, editable video project.
 
-@github <p align="center"><img src="skills/video-remake/media/ad-compare.webp" alt="Left: the original, a creator straightening frizzy curls with a steam brush. Right: the remake, with a made-up creator and a made-up brush, shot for shot" width="548"></p>
+@github <p align="center"><img src="docs/media/ad-compare.webp" alt="Left: the original, a creator straightening frizzy curls with a steam brush. Right: the remake, with a made-up creator and a made-up brush, shot for shot" width="548"></p>
 @github <p align="center"><sub>Left: the original, <a href="https://www.youtube.com/watch?v=fiqE-ll7dUI">Luna Rey's steam brush ad</a> (YouTube, June 2026, 45.5M views).<br>Right: the remake, with a made-up person and product; its 25 shots keep the original's order, cuts and caption timing, every cut within a frame.</sub></p>
-@app ![Left: the original. Right: the remake, with a made-up person and product, shot for shot.](media/ad-compare.webp)
-@app
-@app The original is [Luna Rey's steam brush ad](https://www.youtube.com/watch?v=fiqE-ll7dUI) (YouTube, June 2026, 45.5M views). The remake's 25 shots keep its order, cuts and caption timing, every cut within a frame.
+@app The video above: on the left the original, [Luna Rey's steam brush ad](https://www.youtube.com/watch?v=fiqE-ll7dUI) (YouTube, June 2026, 45.5M views); on the right the remake, with a made-up person and product. Its 25 shots keep the original's order, cuts and caption timing, every cut within a frame.
 
 An open-source skill for AI agents. Install it in [OpenFilm](https://openfilm.dev) with one click and watch it render live; it works the same in Claude Code, Codex and any other agent.
 

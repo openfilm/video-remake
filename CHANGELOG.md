@@ -2,6 +2,13 @@
 
 Newest first. Each version is the one in `skills/video-remake/openfilm.json`, tagged `v<version>`.
 
+## 1.0.1
+
+Its page in OpenFilm opens with the comparison playing: the original on the left, the remake on the right, silent
+(`media/preview.mp4`, its first picture `media/cover.jpg`), and says where the original is from. The README's animated
+comparison is GitHub's alone now and lives in `docs/media/`, so the skill carries the comparison once, as that video;
+the Community page's README says what the video above is.
+
 ## 1.0.0
 
 The first version. Its name is video-remake (视频复刻 in Chinese). Made and tested with Claude Opus 5.5 as the agent.
