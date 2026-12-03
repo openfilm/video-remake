@@ -1,0 +1,244 @@
+{
+  "version": "1.0.0",
+  "repository": "https://github.com/openfilm/video-remake/tree/main/skills/video-remake",
+  "kind": "workflow",
+  "icon": "film",
+  "category": "recipe",
+  "difficulty": 1,
+  "ease": 4,
+  "cost": "generation",
+  "title": {
+    "en": "Video remake",
+    "zh-CN": "视频复刻",
+    "ja": "動画リメイク",
+    "ko": "영상 리메이크",
+    "es": "Remake de vídeo"
+  },
+  "summary": {
+    "en": "Give it a video and say how to use it: your content in the same video, an exact copy, only its pace, captions or colour, or a breakdown. Measured to the frame, remade in layers, checked side by side.",
+    "zh-CN": "给它一条视频，说想怎么用：换成你的内容做同款、逐帧复刻、只学节奏或字幕或调色、换长度和画幅，或者只拉片，讲清它为什么好。每个切点量到帧，分层重做，做完和原片左右对照检查。",
+    "ja": "動画を渡して、使い方を言うだけ。あなたの内容で同じものを、1コマずつそのままに、テンポや字幕や色だけ、長さや形を変えて作るか、なぜ良いのかを分解します。1フレーム単位で測り、レイヤーで作り直し、元の動画と並べて確かめます。",
+    "ko": "영상을 주고 어떻게 쓸지 말하세요. 내 내용으로 똑같이, 프레임까지 그대로, 리듬이나 자막이나 색만, 길이나 화면비를 바꿔 만들거나, 왜 좋은지 풀어 줍니다. 프레임 단위로 재고, 레이어로 다시 만들고, 원본과 나란히 놓고 확인합니다.",
+    "es": "Dale un vídeo y di cómo usarlo: tu contenido en el mismo vídeo, una copia exacta, solo su ritmo, subtítulos o color, o un análisis. Medido al fotograma, rehecho por capas y comparado lado a lado."
+  },
+  "details": {
+    "en": "Best for: a video you love, when you want the same for your product, show or topic, or to know why it works.\nWhat it keeps: what each moment does for the viewer, and when, with your subject and words.\nUses: your content in it, an exact copy, only its pace or look, another length, shape or language, your face, a breakdown.\nYour material first: your product is never generated; paid shots are priced and wait for your yes.\nYou get: the film, every part editable, a side-by-side check, a recipe for the next.\nMade with: Claude Opus 5.5 as the agent (a weaker one makes a weaker film), in OpenFilm, Claude Code or Codex.\nNot for: taking others' footage, music or faces.\nHow to use it: Give the agent the video and say what you want from it.\nHow to use it: Add what is yours: photos, footage, a logo, the words.\nHow to use it: Read its plan and price; say yes.\nHow to use it: Watch it beside the reference; ask for changes.\nTurned off: agents no longer use it; what you made stays.",
+    "zh-CN": "适合：看到喜欢的视频，想给自己的产品、App、节目或话题做同款，或者想知道它好在哪。\n保留什么：原片每一段出现的时刻和用意，换上你的主题、文案和品牌。\n用法：换成你的内容做同款、逐帧复刻、只学节奏/字幕/调色/运镜、几条混着用、换长度/画幅/语言、把人换成你、一次做很多版、只拉片不做片。\n先用你的：你的素材、照片、logo 和文案优先；你的产品从不靠生成；要花钱的镜头先报价，你同意才做。\n你会得到：每一部分都能再改的成片、一条左右对比视频，和一份下一版说一句就能做的配方。\n能在哪用：OpenFilm，以及 Claude Code、Codex 等任何智能体。\n用的模型：Claude Opus 5.5 做智能体；换成弱一些的模型，步骤一样，片子会差一些。\n不适合：拿走别人的画面、音乐或长相。它复刻的是视频的做法，内容换成你的；原片的画面和声音，只有归你所有时才会用。\n怎么用：把视频给智能体（拖进对话，或贴链接），说你想怎么用它。\n怎么用：附上你自己的东西：照片、素材、logo、文案。\n怎么用：看它列的计划：每一段变成什么、花多少钱，同意就行。\n怎么用：和原片并排看成片，用自己的话说哪里要改。\n关掉后：智能体不再用它，已经做好的都还在。",
+    "ja": "こんなときに：気に入った動画と同じものを自分の商品、アプリ、番組、テーマで作りたいとき、なぜ良いのか知りたいとき。\n残すもの：各パートが見る人に何をしているかと、そのタイミング。中身はあなたのテーマ、言葉、ブランドに。\n使える場面：あなたの内容で同じものを、そっくりそのまま、テンポ・字幕・色・カメラだけ、何本かを組み合わせて、長さ・形・言語を変えて、人をあなたに、何本もまとめて、分解だけ。\nあなたの素材から：映像、写真、ロゴ、言葉を優先。商品は生成しません。お金のかかるショットは先に値段を伝え、了承を待ちます。\nできあがるもの：どこでも直せる完成動画、並べて比べる動画、次のバージョンを一言で作れるレシピ。\n使える場所：OpenFilm、そして OpenFilm のスキルを入れた Claude Code や Codex などのエージェント。\n使ったモデル：エージェントは Claude Opus 5.5。弱いモデルでも手順は同じですが、仕上がりは落ちます。\n向かないこと：他人の映像、音楽、顔を持ってくること。動画の作りをあなたの内容で作り直すもので、元の映像や音はあなたのものである場合だけ使います。\n使い方：動画をエージェントに渡し（ドラッグ、またはリンク）、どう使いたいか言います。\n使い方：自分のものを添えます：写真、映像、ロゴ、言葉。\n使い方：計画（各パートが何になり、いくらかかるか）を読んで了承します。\n使い方：元の動画と並べて見て、直したいところを自分の言葉で伝えます。\nオフにすると：エージェントはこのスキルを使わなくなります。作ったものは残ります。",
+    "ko": "이럴 때: 마음에 드는 영상을 내 제품, 앱, 프로그램, 주제로 똑같이 만들고 싶을 때, 왜 좋은지 알고 싶을 때.\n지키는 것: 각 부분이 보는 사람에게 하는 일과 그 순간. 내용은 내 주제, 문구, 브랜드로.\n용도: 내 내용으로 똑같이, 그대로 복제, 리듬·자막·색·카메라만, 여러 영상을 섞어서, 길이·화면비·언어를 바꿔, 사람을 나로, 여러 버전을 한 번에, 분석만.\n내 것부터: 내 영상, 사진, 로고, 문구를 먼저 씁니다. 제품은 생성하지 않습니다. 돈이 드는 장면은 먼저 가격을 알리고 동의를 기다립니다.\n받는 것: 모든 부분을 고칠 수 있는 완성 영상, 나란히 비교하는 영상, 다음 버전을 한마디로 만드는 레시피.\n쓸 수 있는 곳: OpenFilm, 그리고 OpenFilm 스킬을 설치한 Claude Code, Codex 같은 에이전트.\n만든 모델: 에이전트는 Claude Opus 5.5. 더 약한 모델도 같은 단계를 따르지만 결과는 떨어집니다.\n맞지 않는 일: 남의 영상, 음악, 얼굴을 가져오는 것. 영상의 짜임을 내 콘텐츠로 다시 만들고, 원본의 화면과 소리는 내 것일 때만 씁니다.\n사용법: 영상을 에이전트에게 주고(끌어다 놓거나 링크) 어떻게 쓰고 싶은지 말합니다.\n사용법: 내 것을 함께 줍니다: 사진, 영상, 로고, 문구.\n사용법: 계획(각 부분이 무엇이 되고 얼마가 드는지)을 보고 동의합니다.\n사용법: 원본과 나란히 보고, 고칠 곳을 내 말로 말합니다.\n끄면: 에이전트가 이 스킬을 쓰지 않습니다. 만든 것은 그대로 남습니다.",
+    "es": "Ideal para: un vídeo que te encanta, si quieres uno igual para tu producto o tema, o saber por qué funciona.\nQué conserva: lo que cada parte hace por quien mira, en los mismos momentos, con tu tema y tus textos.\nUsos: tu contenido en él, una copia exacta, solo su ritmo o su estilo, otra duración, formato o idioma, tu cara, un análisis.\nLo tuyo primero: tu producto nunca se genera; lo que cuesta dinero se presupuesta y espera tu sí.\nRecibes: el vídeo, todo editable, un lado a lado y una receta para el siguiente.\nHecho con: Claude Opus 5.5 como agente (uno más débil hace un vídeo peor), en OpenFilm, Claude Code o Codex.\nNo sirve para: llevarte el metraje, la música o la cara de otros.\nCómo usarlo: dale el vídeo al agente y di qué quieres de él.\nCómo usarlo: añade lo tuyo: fotos, imágenes, un logo, los textos.\nCómo usarlo: lee su plan y su precio, y di que sí.\nCómo usarlo: mírala junto a la referencia y pide cambios.\nSi se desactiva: los agentes no la usan; lo que hiciste se queda."
+  },
+  "audience": {
+    "en": "Creators, marketers and anyone who sees a video they love and wants their own",
+    "zh-CN": "做内容的人、做营销的人，和每个看到好视频想做同款的人",
+    "ja": "クリエイター、マーケター、気に入った動画で自分のものを作りたいすべての人",
+    "ko": "크리에이터, 마케터, 그리고 좋은 영상을 보고 내 것을 만들고 싶은 모든 사람",
+    "es": "Creadores, profesionales del marketing y cualquiera que vea un vídeo que le encanta y quiera el suyo"
+  },
+  "showcase": {
+    "highlights": {
+      "en": [
+        {
+          "icon": "gauge",
+          "title": "Measured to the frame",
+          "text": "Every cut, camera move, caption, beat and voice is measured first, so each moment lands where the reference's does."
+        },
+        {
+          "icon": "layers",
+          "title": "Remade in layers",
+          "text": "Text, captions, titles and UI as editable pages; underneath, your footage, your photos moved with its camera, or generated shots."
+        },
+        {
+          "icon": "eye",
+          "title": "Checked side by side",
+          "text": "Compared with the reference shot by shot for timing, look, camera, words and sound, with a side-by-side video to watch."
+        },
+        {
+          "icon": "list",
+          "title": "A breakdown worth keeping",
+          "text": "Why it works, a storyboard and every shot: its picture, camera, words, sound and how to make it again, in a report you keep."
+        }
+      ],
+      "zh-CN": [
+        {
+          "icon": "gauge",
+          "title": "量到每一帧",
+          "text": "先量出每个切点、运镜、字幕、卡点和人声再动手，每个关键时刻都落在原片的位置上。"
+        },
+        {
+          "icon": "layers",
+          "title": "分层重做，处处能改",
+          "text": "文字、字幕、标题、界面都是可编辑的页面；下面是你的素材、按原片运镜动起来的照片，或生成的镜头。"
+        },
+        {
+          "icon": "eye",
+          "title": "和原片对照检查",
+          "text": "逐个镜头对比节奏、画面、运镜、文字和声音，附一条左右对比视频。"
+        },
+        {
+          "icon": "list",
+          "title": "值得收藏的拉片报告",
+          "text": "为什么好看、分镜总览、每个镜头的画面、运镜、文字、声音和做法，整理成一份能留着的报告。"
+        }
+      ],
+      "ja": [
+        {
+          "icon": "gauge",
+          "title": "1フレーム単位で測る",
+          "text": "カット、カメラの動き、字幕、ビート、声を先に測るので、大事な瞬間が元の動画と同じところに来ます。"
+        },
+        {
+          "icon": "layers",
+          "title": "レイヤーで作り直す",
+          "text": "文字、字幕、タイトル、UI は編集できるページ。その下に、あなたの映像、元のカメラで動かした写真、または生成したショット。"
+        },
+        {
+          "icon": "eye",
+          "title": "元の動画と並べて確認",
+          "text": "ショットごとにタイミング、見た目、カメラ、文字、音を比べ、並べた比較動画も付けます。"
+        },
+        {
+          "icon": "list",
+          "title": "残しておける分解レポート",
+          "text": "なぜ良いのか、絵コンテ、ショットごとの絵・カメラ・文字・音・作り方をまとめたレポートです。"
+        }
+      ],
+      "ko": [
+        {
+          "icon": "gauge",
+          "title": "프레임 단위로 측정",
+          "text": "컷, 카메라 움직임, 자막, 비트, 목소리를 먼저 재서, 중요한 순간이 원본과 같은 자리에 옵니다."
+        },
+        {
+          "icon": "layers",
+          "title": "레이어로 다시 만들기",
+          "text": "글자, 자막, 제목, UI는 편집 가능한 페이지로. 그 아래에는 내 영상, 원본 카메라로 움직인 사진, 또는 생성한 장면."
+        },
+        {
+          "icon": "eye",
+          "title": "원본과 나란히 확인",
+          "text": "컷마다 타이밍, 화면, 카메라, 글자, 소리를 비교하고, 나란히 놓은 비교 영상도 줍니다."
+        },
+        {
+          "icon": "list",
+          "title": "남겨 둘 만한 분석 보고서",
+          "text": "왜 좋은지, 스토리보드, 컷마다의 그림·카메라·글자·소리·만드는 법을 담은 보고서."
+        }
+      ],
+      "es": [
+        {
+          "icon": "gauge",
+          "title": "Medido fotograma a fotograma",
+          "text": "Cada corte, cámara, subtítulo, golpe y voz se mide antes de hacer nada, para que cada momento caiga donde cae en el original."
+        },
+        {
+          "icon": "layers",
+          "title": "Rehecho por capas",
+          "text": "Textos, subtítulos, títulos e interfaz como páginas editables; debajo, tus imágenes, tus fotos con su cámara o planos generados."
+        },
+        {
+          "icon": "eye",
+          "title": "Comparado lado a lado",
+          "text": "Plano a plano con el original: ritmo, imagen, cámara, textos y sonido, con un vídeo lado a lado para verlo."
+        },
+        {
+          "icon": "list",
+          "title": "Un análisis para guardar",
+          "text": "Por qué funciona, su guion gráfico y cada plano: imagen, cámara, textos, sonido y cómo hacerlo de nuevo, en un informe."
+        }
+      ]
+    }
+  },
+  "examples": {
+    "en": [
+      {
+        "say": "Make one like this for my podcast's new season.",
+        "does": "Its pace, type, light and motion kept; your show's name and date take the place of its words."
+      },
+      {
+        "say": "Same ad with my product: the photos are in assets.",
+        "does": "Your product wherever the reference's appears, from your own photos, never a generated stand-in."
+      },
+      {
+        "say": "Cut my film down to a 15-second vertical teaser.",
+        "does": "Its cuts on the beat kept, each shot reframed for 9:16, every word still readable."
+      },
+      {
+        "say": "Break this video down: why does it work, and how was each shot made?",
+        "does": "A report with its storyboard and every shot's picture, camera, words and sound, and a request to make your own."
+      }
+    ],
+    "zh-CN": [
+      {
+        "say": "照着这条，给我的播客新一季做个同款。",
+        "does": "保留它的节奏、字体、光和动效，换上你的节目名和日期。"
+      },
+      {
+        "say": "同款广告，换成我的产品，照片在 assets 里。",
+        "does": "原片出现产品的地方都换成你的，用你的照片，不会生成一个替身。"
+      },
+      {
+        "say": "把我这条片子剪成 15 秒竖版预告。",
+        "does": "卡点保留，每个镜头重新构图成 9:16，字都还看得清。"
+      },
+      {
+        "say": "帮我拉个片：这条为什么好看，每个镜头怎么做的？",
+        "does": "一份报告：分镜总览，每个镜头的画面、运镜、文字和声音，再给你一句照着做同款的话。"
+      }
+    ],
+    "ja": [
+      {
+        "say": "これと同じものを、私のポッドキャストの新シーズン用に作って。",
+        "does": "テンポ、文字、光、動きはそのまま。番組名と日付があなたのものに。"
+      },
+      {
+        "say": "同じ広告を私の商品で。写真は assets にあります。",
+        "does": "元の商品が出るところはすべてあなたの商品に。あなたの写真から作り、生成した代用品は使いません。"
+      },
+      {
+        "say": "私の動画を15秒の縦型予告にして。",
+        "does": "ビートに合わせたカットはそのまま、9:16 に構図を取り直し、文字も読めるまま。"
+      },
+      {
+        "say": "この動画を分解して。なぜ良いのか、各ショットはどう作ったのか。",
+        "does": "絵コンテと、ショットごとの絵・カメラ・文字・音のレポート。同じものを作るための一言も付きます。"
+      }
+    ],
+    "ko": [
+      {
+        "say": "이거랑 똑같이, 내 팟캐스트 새 시즌 영상으로 만들어 줘.",
+        "does": "리듬, 글자, 빛, 움직임은 그대로, 프로그램 이름과 날짜만 내 것으로."
+      },
+      {
+        "say": "같은 광고를 내 제품으로. 사진은 assets에 있어.",
+        "does": "원본에 제품이 나오는 곳은 모두 내 제품으로. 내 사진으로 만들고, 생성한 대역은 쓰지 않습니다."
+      },
+      {
+        "say": "내 영상을 15초 세로 티저로 잘라 줘.",
+        "does": "비트에 맞춘 컷은 그대로, 9:16으로 다시 구도를 잡고, 글자도 읽히게."
+      },
+      {
+        "say": "이 영상 분석해 줘. 왜 좋은지, 컷마다 어떻게 만들었는지.",
+        "does": "스토리보드와 컷마다의 그림, 카메라, 글자, 소리를 담은 보고서, 그리고 똑같이 만드는 요청 한 줄."
+      }
+    ],
+    "es": [
+      {
+        "say": "Haz uno como este para la nueva temporada de mi pódcast.",
+        "does": "Su ritmo, tipografía, luz y movimiento; el nombre de tu programa y la fecha en lugar de sus textos."
+      },
+      {
+        "say": "El mismo anuncio con mi producto: las fotos están en assets.",
+        "does": "Tu producto donde aparece el del original, a partir de tus fotos, nunca un sustituto generado."
+      },
+      {
+        "say": "Corta mi vídeo en un avance vertical de 15 segundos.",
+        "does": "Sus cortes al ritmo se mantienen, cada plano reencuadrado a 9:16 y cada texto legible."
+      },
+      {
+        "say": "Analiza este vídeo: ¿por qué funciona y cómo se hizo cada plano?",
+        "does": "Un informe con su guion gráfico y la imagen, cámara, textos y sonido de cada plano, y una petición para hacer el tuyo."
+      }
+    ]
+  }
+}
