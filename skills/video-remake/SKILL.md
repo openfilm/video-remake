@@ -1,6 +1,6 @@
 ---
 name: video-remake
-description: Make a video from a reference video in OpenFilm: the same video carrying the person's own content (their product, app, people, words, topic, footage, brand), an exact copy, only some of it learned (its pace and cuts, captions, colour, titles, camera, music beat), several references mixed, another length, shape or language, many versions from one reference (products, hooks, languages), a small change to their own finished film, or a plain breakdown of why it works and how it was made. Use whenever the person gives a video, as a file or a link, to copy, follow, learn from, sell with or take apart (复刻, 照着做, 做个同款, 一模一样, 换成我的产品/我的人/我的 App, 带货, 学它的节奏/字幕/调色/运镜, 拆解, 拉片, 为什么好看, 英文版, 多做几条, 照上次那个).
+description: "Make a video from a reference video in OpenFilm: the same video carrying the person's own content (their product, app, people, words, topic, footage, brand), an exact copy, only some of it learned (its pace and cuts, captions, colour, titles, camera, music beat), several references mixed, another length, shape or language, many versions from one reference (products, hooks, languages), a small change to their own finished film, or a plain breakdown of why it works and how it was made. Use whenever the person gives a video, as a file or a link, to copy, follow, learn from, sell with or take apart (复刻, 照着做, 做个同款, 一模一样, 换成我的产品/我的人/我的 App, 带货, 学它的节奏/字幕/调色/运镜, 拆解, 拉片, 为什么好看, 英文版, 多做几条, 照上次那个)."
 ---
 
 # Make it from a reference
@@ -35,7 +35,7 @@ Read the request as one of these, or a mix; say it back in a line and go on.
 ## First, what they already have
 
 Before asking anything, look at what is here: `assets/` and `references/`, a README or brand files, their Library
-(`npx openfilm get my-media`). Their product photos, screenshots, logo, colours, fonts, footage and voice are the
+(`npx openfilm media get my-media`). Their product photos, screenshots, logo, colours, fonts, footage and voice are the
 content. A reference given as a link is downloaded with a tool on this computer when they agree to it (yt-dlp);
 otherwise ask for the file.
 
@@ -52,7 +52,7 @@ otherwise ask for the file.
 2. **Look at it.** `… sheet <video> [a-b]` puts its frames on one picture with their times (`--every 0.1` or `--all` for
    a stretch frame by frame). `… captions <video>` writes its caption track (`captions.vtt`: every line's time, place,
    size, colours, entrance) and pictures of every line: read the words from them once and fill in the cues.
-3. **Hear it.** `npx openfilm get asr --src <video>` (or any transcriber here) times its words; `study`, `sheet` and
+3. **Hear it.** `npx openfilm media get asr --src <video>` (or any transcriber here) times its words; `study`, `sheet` and
    `captions` then show them. A voice's tone and music's mood you cannot hear: say so where it matters.
 4. **Understand it,** in a few lines the person can read:
    - why it works;

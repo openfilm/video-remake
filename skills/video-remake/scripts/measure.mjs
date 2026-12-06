@@ -635,7 +635,7 @@ async function study(file, out) {
       ? `Music (notes held, then jumping to the next), ${pct(share('music'))} of what is heard: ${music.map((x) => `${fmt(x.from)}–${fmt(x.to)}`).join(' · ')}${voice.length ? '; music under a voice is not told apart' : ''}.`
       : `No music${voice.length ? ' heard apart from the voice (music under a voice is not told apart)' : ''}.`);
     if (words) lines2.push('', `Words (${basename(vtt)}): ${words.length} timed; the first: ${words.slice(0, 12).map((w) => `${fmt(w.t)} ${w.text}`).join(' · ')}`);
-    else lines2.push(`Words: not read; to time them, \`npx openfilm get asr --src ${file}\` (or any transcriber writing ${basename(vtt)} beside it).`);
+    else lines2.push(`Words: not read; to time them, \`npx openfilm media get asr --src ${file}\` (or any transcriber writing ${basename(vtt)} beside it).`);
     lines2.push('');
     if (sound.tempo) lines2.push(`A steady beat: ${sound.tempo.bpm} a minute (clarity ${sound.tempo.clarity}), the first at ${fmt(sound.tempo.beats[0])}, then every ${fmt(60 / sound.tempo.bpm)} s.`);
     else lines2.push('No steady beat.');
@@ -1702,7 +1702,7 @@ async function compare(refFile, remakeFile, { out, fit = false, film, map, part,
     const said = leaks.words.length ? `longest shared run ${leaks.words.length} ${leaks.words.cjk ? 'characters' : 'words'} at ${fmt(leaks.words.at)}, 「${leaks.words.run}」` : 'no shared run';
     lines.push(`- words: ${Math.round(leaks.words.share * 100)}% of the remake's 6-token runs are the reference's; ${said}${leaks.words.long || leaks.words.share > 0.2 ? '. Only right when the person asked for the same words' : ''}`);
   } else {
-    lines.push(`- words: not measured, no ${leaks.wordsMissing} (npx openfilm get asr)`);
+    lines.push(`- words: not measured, no ${leaks.wordsMissing} (npx openfilm media get asr)`);
   }
   lines.push('');
   writeFileSync(join(folder, 'compare.md'), lines.join('\n'));
