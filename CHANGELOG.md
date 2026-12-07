@@ -6,8 +6,7 @@ Newest first. Each version is the one in `skills/video-remake/openfilm.json`, ta
 
 What the agent reads is English throughout, as every OpenFilm skill: the description no longer ends in a list of
 Chinese phrases, and the table of requests says what people mean in English, in whatever language they ask. The
-description is shorter (about 430 characters), and its first sentence says on its own what the skill is for, which is
-what an agent sees when its list of skills is too long to show whole.
+description is shorter (about 450 characters), and its first sentence says on its own what the skill is for.
 
 It follows OpenFilm's agent loop: before making a film it reads OpenFilm's film and media skills in one command
 (`openfilm skill openfilm/film openfilm/media`), its media come from `openfilm media get`, the film renders with
