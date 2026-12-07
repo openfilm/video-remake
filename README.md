@@ -175,7 +175,7 @@ The skill was developed and tested with Claude Opus 5.5 as the agent, and every 
 </details>
 <details><summary><b>Does it need OpenFilm?</b></summary>
 
-Yes. It delivers an OpenFilm video project, rendered and checked by OpenFilm. Install it in OpenFilm and it is ready to use; in another agent, the skill calls OpenFilm itself when it needs it, with nothing else to install.
+Yes, OpenFilm 0.5.4 or later. It delivers an OpenFilm video project, rendered and checked by OpenFilm. Install it in OpenFilm and it is ready to use; in another agent, the skill calls OpenFilm itself when it needs it, with nothing else to install.
 
 </details>
 <details><summary><b>What languages does it speak?</b></summary>

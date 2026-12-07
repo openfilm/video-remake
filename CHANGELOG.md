@@ -4,6 +4,8 @@ Newest first. Each version is the one in `skills/video-remake/openfilm.json`, ta
 
 ## 1.1.0
 
+Needs OpenFilm 0.5.4 or later, whose commands it uses: an older OpenFilm keeps 1.0.1 until it is updated.
+
 What the agent reads is English throughout, as every OpenFilm skill: the description no longer ends in a list of
 Chinese phrases, and the table of requests says what people mean in English, in whatever language they ask. The
 description is shorter (about 450 characters), and its first sentence says on its own what the skill is for.
