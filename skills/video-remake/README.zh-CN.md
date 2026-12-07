@@ -158,7 +158,7 @@ npx skills add openfilm/video-remake
 
 ### 一定要有 OpenFilm 吗？
 
-要，OpenFilm 0.5.4 或更新的版本。交付的是 OpenFilm 视频工程，由 OpenFilm 渲染和检查。在 OpenFilm 里装上就能用；在别的智能体里，技能会在需要时自己调用 OpenFilm，不用另外装。
+要。交付的是 OpenFilm 视频工程，由 OpenFilm 渲染和检查。在 OpenFilm 里装上就能用；在别的智能体里，技能会在需要时自己调用 OpenFilm，不用另外装。
 
 ### 支持哪些语言？
 

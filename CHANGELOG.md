@@ -2,9 +2,13 @@
 
 Newest first. Each version is the one in `skills/video-remake/openfilm.json`, tagged `v<version>`.
 
-## 1.1.0
+## 1.1.1
 
-Needs OpenFilm 0.5.4 or later, whose commands it uses: an older OpenFilm keeps 1.0.1 until it is updated.
+Works in OpenFilm 0.5.3 as well: it reads OpenFilm's film and media skills with a command each, as 0.5.3's
+`openfilm skill` reads one skill at a time (1.1.0 named both in one command, so 0.5.3 gave it only the film's).
+Everything else it runs is in 0.5.3 already: it needs no newer OpenFilm.
+
+## 1.1.0
 
 What the agent reads is English throughout, as every OpenFilm skill: the description no longer ends in a list of
 Chinese phrases, and the table of requests says what people mean in English, in whatever language they ask. The

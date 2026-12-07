@@ -10,8 +10,8 @@ the reference's did there, now about their subject, in a form that fits it; each
 is as rich as the reference's; every part stays editable. Copying the reference's own story, product or jokes is not a
 remake, and neither is a cheaper look.
 
-It is made in OpenFilm. Before making a film, read OpenFilm's film and media skills too, both in one command:
-`openfilm skill openfilm/film openfilm/media`. A breakdown alone needs neither. Outside OpenFilm's own app, where there
+It is made in OpenFilm. Before making a film, read OpenFilm's film and media skills too: `openfilm skill openfilm/film`
+and `openfilm skill openfilm/media`. A breakdown alone needs neither. Outside OpenFilm's own app, where there
 is no `openfilm` command, run `npx -y openfilm@latest` first and follow what it prints: how to work with the person,
 how its commands run there, and OpenFilm's skills, so nothing else has to be installed with this one.
 

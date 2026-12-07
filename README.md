@@ -5,7 +5,7 @@
 <p align="center">Copy it frame for frame, or make your own like it, delivered as a complete, layered, editable video project.</p>
 
 <p align="center">
-  <a href="CHANGELOG.md"><img alt="version: 1.1.0" src="https://img.shields.io/badge/version-1.1.0-00bec8"></a>
+  <a href="CHANGELOG.md"><img alt="version: 1.1.1" src="https://img.shields.io/badge/version-1.1.1-00bec8"></a>
   <a href="LICENSE"><img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-3f3f46"></a>
   <a href="#quick-start"><img alt="runs in: OpenFilm · any agent" src="https://img.shields.io/badge/runs%20in-OpenFilm%20%C2%B7%20any%20agent-18181b"></a>
 </p>
@@ -175,7 +175,7 @@ The skill was developed and tested with Claude Opus 5.5 as the agent, and every 
 </details>
 <details><summary><b>Does it need OpenFilm?</b></summary>
 
-Yes, OpenFilm 0.5.4 or later. It delivers an OpenFilm video project, rendered and checked by OpenFilm. Install it in OpenFilm and it is ready to use; in another agent, the skill calls OpenFilm itself when it needs it, with nothing else to install.
+Yes. It delivers an OpenFilm video project, rendered and checked by OpenFilm. Install it in OpenFilm and it is ready to use; in another agent, the skill calls OpenFilm itself when it needs it, with nothing else to install.
 
 </details>
 <details><summary><b>What languages does it speak?</b></summary>

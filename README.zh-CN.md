@@ -5,7 +5,7 @@
 <p align="center">可逐帧复刻，也可同款创作，交付完整、分层、可编辑的视频工程。</p>
 
 <p align="center">
-  <a href="CHANGELOG.md"><img alt="version: 1.1.0" src="https://img.shields.io/badge/version-1.1.0-00bec8"></a>
+  <a href="CHANGELOG.md"><img alt="version: 1.1.1" src="https://img.shields.io/badge/version-1.1.1-00bec8"></a>
   <a href="LICENSE"><img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-3f3f46"></a>
   <a href="#快速开始"><img alt="runs in: OpenFilm · any agent" src="https://img.shields.io/badge/runs%20in-OpenFilm%20%C2%B7%20any%20agent-18181b"></a>
 </p>
@@ -175,7 +175,7 @@ npx skills add openfilm/video-remake
 </details>
 <details><summary><b>一定要有 OpenFilm 吗？</b></summary>
 
-要，OpenFilm 0.5.4 或更新的版本。交付的是 OpenFilm 视频工程，由 OpenFilm 渲染和检查。在 OpenFilm 里装上就能用；在别的智能体里，技能会在需要时自己调用 OpenFilm，不用另外装。
+要。交付的是 OpenFilm 视频工程，由 OpenFilm 渲染和检查。在 OpenFilm 里装上就能用；在别的智能体里，技能会在需要时自己调用 OpenFilm，不用另外装。
 
 </details>
 <details><summary><b>支持哪些语言？</b></summary>
