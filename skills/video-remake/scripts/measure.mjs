@@ -1699,7 +1699,7 @@ async function compare(refFile, remakeFile, { out, fit = false, film, map, part,
   for (const s of leaks.sound) lines.push(`- sound: ${fmt(s.from)}–${fmt(s.to)} plays the reference's sound from ${fmt(s.refFrom)} (${s.count} landmarks)`);
   for (const p of leaks.drawn) lines.push(`- drawn: ${fmt(p.from)}–${fmt(p.to)} is as alike as its frames from ${fmt(p.refFrom)}, with only pages playing: a copy drawn frame for frame`);
   if (leaks.words) {
-    const said = leaks.words.length ? `longest shared run ${leaks.words.length} ${leaks.words.cjk ? 'characters' : 'words'} at ${fmt(leaks.words.at)}, 「${leaks.words.run}」` : 'no shared run';
+    const said = leaks.words.length ? `longest shared run ${leaks.words.length} ${leaks.words.cjk ? 'characters' : 'words'} at ${fmt(leaks.words.at)}, "${leaks.words.run}"` : 'no shared run';
     lines.push(`- words: ${Math.round(leaks.words.share * 100)}% of the remake's 6-token runs are the reference's; ${said}${leaks.words.long || leaks.words.share > 0.2 ? '. Only right when the person asked for the same words' : ''}`);
   } else {
     lines.push(`- words: not measured, no ${leaks.wordsMissing} (npx openfilm media get asr)`);

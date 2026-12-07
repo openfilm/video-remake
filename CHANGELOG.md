@@ -2,6 +2,18 @@
 
 Newest first. Each version is the one in `skills/video-remake/openfilm.json`, tagged `v<version>`.
 
+## 1.1.0
+
+What the agent reads is English throughout, as every OpenFilm skill: the description no longer ends in a list of
+Chinese phrases, and the table of requests says what people mean in English, in whatever language they ask. The
+description is shorter (about 430 characters), and its first sentence says on its own what the skill is for, which is
+what an agent sees when its list of skills is too long to show whole.
+
+It follows OpenFilm's agent loop: before making a film it reads OpenFilm's film and media skills in one command
+(`openfilm skill openfilm/film openfilm/media`), its media come from `openfilm media get`, the film renders with
+`openfilm film render`, and `measure` is spelled out once, with where it writes. `compare` quotes a run of shared words
+in plain quotes.
+
 ## 1.0.1
 
 Its page in OpenFilm opens with the comparison playing: the original on the left, the remake on the right, silent

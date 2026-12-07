@@ -5,7 +5,7 @@
 <p align="center">Copy it frame for frame, or make your own like it, delivered as a complete, layered, editable video project.</p>
 
 <p align="center">
-  <a href="CHANGELOG.md"><img alt="version: 1.0.1" src="https://img.shields.io/badge/version-1.0.1-00bec8"></a>
+  <a href="CHANGELOG.md"><img alt="version: 1.1.0" src="https://img.shields.io/badge/version-1.1.0-00bec8"></a>
   <a href="LICENSE"><img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-3f3f46"></a>
   <a href="#quick-start"><img alt="runs in: OpenFilm · any agent" src="https://img.shields.io/badge/runs%20in-OpenFilm%20%C2%B7%20any%20agent-18181b"></a>
 </p>

@@ -5,7 +5,7 @@
 <p align="center">可逐帧复刻，也可同款创作，交付完整、分层、可编辑的视频工程。</p>
 
 <p align="center">
-  <a href="CHANGELOG.md"><img alt="version: 1.0.1" src="https://img.shields.io/badge/version-1.0.1-00bec8"></a>
+  <a href="CHANGELOG.md"><img alt="version: 1.1.0" src="https://img.shields.io/badge/version-1.1.0-00bec8"></a>
   <a href="LICENSE"><img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-3f3f46"></a>
   <a href="#快速开始"><img alt="runs in: OpenFilm · any agent" src="https://img.shields.io/badge/runs%20in-OpenFilm%20%C2%B7%20any%20agent-18181b"></a>
 </p>

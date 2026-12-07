@@ -1,47 +1,53 @@
 ---
 name: video-remake
-description: "Make a video from a reference video in OpenFilm: the same video carrying the person's own content (their product, app, people, words, topic, footage, brand), an exact copy, only some of it learned (its pace and cuts, captions, colour, titles, camera, music beat), several references mixed, another length, shape or language, many versions from one reference (products, hooks, languages), a small change to their own finished film, or a plain breakdown of why it works and how it was made. Use whenever the person gives a video, as a file or a link, to copy, follow, learn from, sell with or take apart (复刻, 照着做, 做个同款, 一模一样, 换成我的产品/我的人/我的 App, 带货, 学它的节奏/字幕/调色/运镜, 拆解, 拉片, 为什么好看, 英文版, 多做几条, 照上次那个)."
+description: "Make a video from a reference video, or take one apart. Read it whenever the person gives a video, as a file or a link, to copy, follow, learn from, sell with or break down: the same video with their own product, app, people, words or footage; an exact copy; only its pace, cuts, captions, colour or camera; several references mixed; another length, shape or language; many versions of one; a change to their own film; or why it works and how it was made."
 ---
 
 # Make it from a reference
 
 A remake keeps what makes the reference work and gives it the person's content. Each moment does for the viewer what
 the reference's did there, now about their subject, in a form that fits it; each moment lands when it should; the look
-is as rich as the reference's; every part stays editable. Copying the reference's own story,
-product or jokes is not a remake, and neither is a cheaper look.
+is as rich as the reference's; every part stays editable. Copying the reference's own story, product or jokes is not a
+remake, and neither is a cheaper look.
 
-It is made in OpenFilm. Outside OpenFilm's own app, unless OpenFilm's skills are already here, run
-`npx -y openfilm@latest` first and follow what it prints: how to work with the person, and OpenFilm's own skills (how a
-film is made, its media, its canvas), so nothing else has to be installed with this one.
+It is made in OpenFilm. Before making a film, read OpenFilm's film and media skills too, both in one command:
+`openfilm skill openfilm/film openfilm/media`. A breakdown alone needs neither. Outside OpenFilm's own app, where there
+is no `openfilm` command, run `npx -y openfilm@latest` first and follow what it prints: how to work with the person,
+how its commands run there, and OpenFilm's skills, so nothing else has to be installed with this one.
+
+`measure` below stands for `node <this skill's folder>/scripts/measure.mjs`, written out in full each time: the folder
+its skill tag names, or the one this file is in. It needs only Node.js and ffmpeg, writes beside the video it measures
+(`references/ad.mp4` → `references/ad/`) unless `--out` says where, and never into the skill's folder.
 
 ## What they want from it
 
-Read the request as one of these, or a mix; say it back in a line and go on.
+Read the request as one of these, or a mix; say it back in a line and go on. They may ask in any language: the
+examples are what they mean, not the words they must use.
 
-| They say | It is | Kept from the reference |
+| They ask | It is | Kept from the reference |
 |---|---|---|
-| 做个同款, 照着做, 讲我的… | the same video, their content | its beats (when each lands, what each does), framing, camera, type, colour, motion |
-| 换成我的产品, 带货 | the same ad for their product | the same, with their product wherever the reference's appears |
-| 一模一样, 复刻 (theirs to use) | a copy, frame for frame, made again so every part can change | all of it |
-| 只学节奏/卡点/字幕/调色/运镜 | only those, on their material | only those |
-| 节奏照 a，配色照 b | each part from its own reference | each its part |
-| 横屏, 20 秒, 英文版 | another shape, length or language | all that still fits; time anchored or scaled; words translated |
-| 把人换成我 (a photo) | the same, with their person | all but who |
-| 多做几条, 换几个产品/钩子 | many versions of one recipe | the recipe; each version's slots changed |
-| 把我这条的年份/文案换掉 | a change to their own film | everything but the change |
-| 为什么好看, 拉片, 拆给我听 | a breakdown, no film | none |
-| 照上次那个 | a kept recipe | what it says |
+| "one like this", "the same, but about mine" | the same video, their content | its beats (when each lands, what each does), framing, camera, type, colour, motion |
+| "the same ad with my product", a video that sells | the same ad for their product | the same, with their product wherever the reference's appears |
+| "exactly the same", a copy (when it is theirs to use) | a copy, frame for frame, made again so every part can change | all of it |
+| "just its pace", its beat, captions, colour or camera | only those, on their material | only those |
+| "the pace of this one, the colours of that one" | each part from its own reference | each its part |
+| "landscape", "20 seconds", "in English" | another shape, length or language | all that still fits; time anchored or scaled; words translated |
+| "put me in it" (with a photo) | the same, with their person | all but who |
+| "make several", other products or hooks | many versions of one recipe | the recipe; each version's slots changed |
+| "change the year in my film", new words | a change to their own film | everything but the change |
+| "why does it work", "break it down" | a breakdown, no film | none |
+| "like last time" | a kept recipe | what it says |
 
 ## First, what they already have
 
-Before asking anything, look at what is here: `assets/` and `references/`, a README or brand files, their Library
-(`npx openfilm media get my-media`). Their product photos, screenshots, logo, colours, fonts, footage and voice are the
-content. A reference given as a link is downloaded with a tool on this computer when they agree to it (yt-dlp);
-otherwise ask for the file.
+Before asking anything, look at what is here: `assets/` and `references/`, a README or brand files, and their own media
+(`openfilm media get my-media --prompt "<words>"`). Their product photos, screenshots, logo, colours, fonts, footage and
+voice are the content. A reference given as a link is downloaded into `references/` with a tool on this computer
+(yt-dlp) when they agree to it; otherwise ask for the file.
 
 ## Read the reference
 
-1. **Measure it.** `node <this skill's folder>/scripts/measure.mjs study <video>` gives:
+1. **Measure it.** `measure study <video>` gives:
    - every cut to the frame;
    - each shot's camera (still, pushed, panned, hand-held) and whether things move in it; a picture moving inside a
      frame that holds still (a screenshot pushed in between a template's title and captions) is measured inside it;
@@ -49,10 +55,11 @@ otherwise ask for the file.
    - the text on screen and the sound: loudness, voice, music, beat, hits;
    - `storyboard.jpg`, every shot's frame with its number, start, length and how it was made, and each shot's first and
      middle frames in `shots/`.
-2. **Look at it.** `… sheet <video> [a-b]` puts its frames on one picture with their times (`--every 0.1` or `--all` for
-   a stretch frame by frame). `… captions <video>` writes its caption track (`captions.vtt`: every line's time, place,
-   size, colours, entrance) and pictures of every line: read the words from them once and fill in the cues.
-3. **Hear it.** `npx openfilm media get asr --src <video>` (or any transcriber here) times its words; `study`, `sheet` and
+2. **Look at it.** `measure sheet <video> [a-b]` puts its frames on one picture with their times (`--every 0.1` or
+   `--all` for a stretch frame by frame). `measure captions <video>` writes its caption track (`captions.vtt`: every
+   line's time, place, size, colours, entrance) and pictures of every line: read the words from them once and fill in
+   the cues.
+3. **Hear it.** `openfilm media get asr --src <video>` (or any transcriber here) times its words; `study`, `sheet` and
    `captions` then show them. A voice's tone and music's mood you cannot hear: say so where it matters.
 4. **Understand it,** in a few lines the person can read:
    - why it works;
@@ -76,7 +83,8 @@ style), and what it becomes for them.
   - Where a voice drives it: write their script, make the voice first, and put each event on its words.
   - Where music or picture drives it: keep the reference's seconds and hits; cuts land on the whole millisecond
     `study` gives.
-  - Narration fits about 4–5 Chinese characters or 2–3 English words a second; cut words, not pace.
+  - Narration fits about 2–3 English words or 4–5 Chinese characters a second; for another language, time a line of
+    it. Cut words, not pace.
   - For another length, take a stretch of the reference at its own pace when only some of it is learned; scale the
     whole (`--fit`) only when all of it must stay.
 - **Look.** As dense, as well typed (the same kind of face), as layered and as clear as the reference. The reference's
@@ -95,8 +103,8 @@ work through to the finished film.
   titles, logos, UI, charts, motion graphics, stickers, picture-in-picture frames.
 - **Underneath, in this order:**
   1. their own footage;
-  2. their photos given the reference's camera: `… motion <video> a-b` measures a shot's camera as keyframes, and
-     `--box x,y,w,h` measures a part of the frame that moves on its own;
+  2. their photos given the reference's camera: `measure motion <video> a-b` measures a shot's camera as keyframes,
+     and `--box x,y,w,h` measures a part of the frame that moves on its own;
   3. generated.
 - **Generating:**
   - Their physical product is never generated: use their photos, or a clip made from their photo, with its logo as a
@@ -123,13 +131,13 @@ work through to the finished film.
 
 ## Check
 
-Render, then look at the reference and the film side by side at the opening and at the three moments that define it;
-fix what is clearly wrong in one pass. Then answer three questions:
+Render it (`openfilm film render`), then look at the reference and the film side by side at the opening and at the
+three moments that define it; fix what is clearly wrong in one pass. Then answer three questions:
 - **Theirs:** does every beat now do its work for their subject, with nothing of the reference's own content left?
 - **Look:** is it as visible, dense and well typed as the reference?
 - **Time:** do the moments that matter land?
 
-`… compare <reference> <render>` measures what was asked:
+`measure compare <reference> <render>` measures what was asked:
 - cuts, changes and hits with their offsets, and the rhythm;
 - each shot's look and camera, the text on screen and the sound;
 - anything of the reference left inside, and `side.mp4`.
@@ -140,7 +148,7 @@ Its options: `--only` for only some, `--fit` or `--map` when the length or words
 ## Many versions, other languages
 
 - Keep `references/<name>/recipe.md`: the beats, what each does and when it lands, the systems and styles, the sound,
-  each shot's route and cost. "照上次那个" and every version start from it.
+  each shot's route and cost. "Like last time" and every version start from it.
 - For many versions (products, hooks, languages), make one project per version from the recipe, change its slots, and
   check each.
 - For another language, translate the captions and on-screen words with the person or in their words, make the voice in
@@ -172,8 +180,9 @@ comes from `study`, `captions` and the transcript; what is inferred says so and 
    shots, one group a scene, with the people, places and props each needs and the request to send; the sound (the
    voice and its pace, the music's tempo and where it changes, the effects on which hits, the loudness). Each part with
    the evidence for its route.
-6. **The recipe:** what to keep, what to change, what to prepare, the steps in order, and 「想做同款，这样说：」, a
-   request they can copy, filled in for this video. It is also `recipe.md`, beside the report.
+6. **The recipe:** what to keep, what to change, what to prepare, the steps in order, and a request they can copy to
+   make one like it, filled in for this video and headed in their language ("To make one like this, say:"). It is also
+   `recipe.md`, beside the report.
 7. **What could not be measured:** what could not be seen or heard, and how sure each route is.
 
 ## Their content, and no one else's
@@ -187,7 +196,7 @@ comes from `study`, `captions` and the transcript; what is inferred says so and 
 
 ## When done
 
-Tell them briefly, in their words:
+Tell them briefly, in their language:
 - what was kept and what changed;
 - what it cost;
 - what could not be matched, and why;
